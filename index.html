@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore 20 Indian challenges as ethical business opportunities with customers, revenue models, starting capital, risks, and first steps.">
+  <meta name="theme-color" content="#132017">
+  <title>Bharat Opportunity Atlas — 20 Problems Worth Solving</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#opportunities">Skip to opportunities</a>
+
+  <header class="topbar">
+    <a class="brand" href="#">
+      <span class="brand-mark">भा</span>
+      <span>Bharat<br><b>Opportunity Atlas</b></span>
+    </a>
+    <nav>
+      <a href="#opportunities">20 opportunities</a>
+      <a href="#method">Method</a>
+      <a href="#sources">Sources</a>
+    </nav>
+    <button class="saved-button" id="savedButton" type="button">
+      Shortlist <span id="savedCount">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-image" role="img" aria-label="Indian farmer harvesting rice in Karnataka"></div>
+      <div class="hero-shade"></div>
+      <div class="rangoli" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="kicker">India · Problems · Enterprise</p>
+        <h1>Every problem hides<br><em>a market.</em></h1>
+        <p class="hero-copy">20 hard Indian challenges mapped into practical, ethical businesses. Find customer pain, revenue model, first pilot, and real risk.</p>
+        <a class="hero-button" href="#opportunities">Explore opportunities <span>↓</span></a>
+      </div>
+      <div class="hero-stat">
+        <strong>20</strong>
+        <span>problems mapped<br>to business models</span>
+      </div>
+    </section>
+
+    <section class="intro">
+      <div>
+        <p class="section-kicker">Build where value leaks</p>
+        <h2>Profit by reducing waste,<br>friction, risk, and exclusion.</h2>
+      </div>
+      <p>Wealth grows when business creates measurable value. These are starting maps, not guaranteed returns. Validate locally, obey regulation, treat workers fairly, and charge customers only when outcomes improve.</p>
+    </section>
+
+    <section class="explorer" id="opportunities">
+      <div class="toolbar">
+        <label class="search">
+          <span>⌕</span>
+          <input id="searchInput" type="search" placeholder="Search problem, customer, or model…" autocomplete="off">
+        </label>
+        <div class="capital-filter">
+          <span>Starting capital</span>
+          <select id="capitalFilter">
+            <option value="all">Any budget</option>
+            <option value="micro">Under ₹2 lakh</option>
+            <option value="small">₹2–10 lakh</option>
+            <option value="growth">₹10 lakh+</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="category-tabs" id="categoryTabs" aria-label="Opportunity categories"></div>
+      <div class="results-row">
+        <p><strong id="resultCount">20</strong> opportunities</p>
+        <button id="clearFilters" type="button">Clear filters</button>
+      </div>
+      <div class="card-grid" id="cardGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>
+        <strong>No opportunity matches.</strong>
+        <button type="button" id="emptyClear">Show all 20</button>
+      </div>
+    </section>
+
+    <section class="principle">
+      <div class="principle-photo"></div>
+      <div class="principle-copy">
+        <p class="section-kicker">Core principle</p>
+        <blockquote>“Do not monetise suffering. Monetise the removal of suffering.”</blockquote>
+        <p>Strong opportunity aligns three things: customer pays, society gains, and unit economics improve with scale.</p>
+        <div class="formula">
+          <span>Pain frequency</span><b>×</b><span>Ability to pay</span><b>×</b><span>Repeatable delivery</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="method" id="method">
+      <div class="method-heading">
+        <p class="section-kicker">How to use this atlas</p>
+        <h2>Research before revenue.</h2>
+      </div>
+      <div class="method-steps">
+        <article><span>01</span><h3>Pick one district</h3><p>National problem varies by locality. Map current alternatives, buyers, regulation, and failure points.</p></article>
+        <article><span>02</span><h3>Sell before scaling</h3><p>Interview 20 users. Secure 3 paid pilots. Avoid building technology before willingness to pay exists.</p></article>
+        <article><span>03</span><h3>Measure outcome</h3><p>Track money saved, waste reduced, time recovered, income raised, or risk removed.</p></article>
+        <article><span>04</span><h3>Build a moat</h3><p>Win through local trust, distribution, operations data, financing, or supplier density—not copied features.</p></article>
+      </div>
+    </section>
+
+    <section class="sources" id="sources">
+      <div>
+        <p class="section-kicker">Evidence & limits</p>
+        <h2>Directional, not investment advice.</h2>
+      </div>
+      <div class="source-copy">
+        <p>Problem statements draw on Government of India and public datasets. Capital bands are illustrative operating estimates, not quotations. Demand, margins, permits, taxes, and viability require local validation.</p>
+        <div class="source-links">
+          <a href="https://www.data.gov.in/" target="_blank" rel="noreferrer">Open Government Data India ↗</a>
+          <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2148529" target="_blank" rel="noreferrer">Post-harvest loss study ↗</a>
+          <a href="https://www.mospi.gov.in/national-sample-survey-office" target="_blank" rel="noreferrer">MoSPI labour statistics ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="brand"><span class="brand-mark">भा</span><span>Bharat<br><b>Opportunity Atlas</b></span></div>
+    <p>Built to inspire ethical enterprise, not exploit hardship.</p>
+    <button id="creditsButton" type="button">Photo credits</button>
+  </footer>
+
+  <dialog class="detail-dialog" id="detailDialog">
+    <button class="dialog-close" type="button" aria-label="Close">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+
+  <aside class="shortlist" id="shortlist" aria-hidden="true">
+    <div class="shortlist-head">
+      <div><small>Your saved ideas</small><h2>Shortlist</h2></div>
+      <button id="closeShortlist" type="button" aria-label="Close shortlist">×</button>
+    </div>
+    <div id="shortlistItems"></div>
+    <button class="clear-shortlist" id="clearShortlist" type="button">Clear shortlist</button>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+
+  <dialog class="credits-dialog" id="creditsDialog">
+    <button class="dialog-close" type="button" aria-label="Close">×</button>
+    <h2>Photo credits</h2>
+    <p>Photos cropped for layout. Licences remain with creators.</p>
+    <ul>
+      <li>Rice farmer, Karnataka — Nanditha Gogate / WELL Labs, CC BY-SA 4.0</li>
+      <li>Mavallipura landfill — L. Shyamal, CC BY-SA 4.0</li>
+      <li>Rural water tower, Karnataka — Vraj Acharya / WELL Labs, CC BY-SA 4.0</li>
+      <li>Rooftop solar, Gujarat — Nizil Shah, CC BY-SA 4.0</li>
+      <li>Spice market, India — Marc Shandro, CC BY 2.0</li>
+      <li>Bengaluru traffic — Harsha K R, CC BY-SA 2.0</li>
+    </ul>
+    <p><a href="https://commons.wikimedia.org/" target="_blank" rel="noreferrer">Source: Wikimedia Commons ↗</a></p>
+  </dialog>
+</body>
+</html>
